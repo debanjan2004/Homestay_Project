@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanchan View Homestay | Wake up to Kanchenjunga</title>
+  <meta name="description" content="A hill homestay with Kanchenjunga views from your window.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/modern.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#home">Nature View</a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#location">Location</a>
+    <a href="#book">Book</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <!-- Drawn mountains show until images/hero.jpg is added -->
+    <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle class="sun" cx="930" cy="190" r="48" fill="#ffd58a"/>
+      <path class="layer far" fill="#dfe8f2" d="M0 430 180 300 300 360 470 170 560 250 650 120 760 270 860 210 1010 350 1200 260V600H0Z"/>
+      <path class="layer mid" fill="#5d7f8c" d="M0 450 220 370 420 470 640 380 880 490 1040 400 1200 450V600H0Z"/>
+      <path class="layer near" fill="#1f4037" d="M0 520 260 450 520 540 800 460 1200 550V600H0Z"/>
+    </svg>
+    <div class="photo"></div>
+    <div class="mist" aria-hidden="true"></div>
+    <div class="mist two" aria-hidden="true"></div>
+    
+    <div class="hero-text">
+      <p class="eyebrow">Family homestay in the hills</p>
+      <h1><span>Wake up to</span> <span><em>Kanchenjunga</em></span></h1>
+      <p>Slow mornings, warm food and the mountains right outside your window.</p>
+      <a class="btn" href="#book">Check availability</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-wrap">
+      <div class="about-photo slides" role="img" aria-label="Photos of our homestay">
+        <div style="background-image:url('images/Sunrise_Gallery.jpeg')"></div>
+        <div style="background-image:url('images/Landscape1_Gallery.jpeg')"></div>
+        <div style="background-image:url('images/Sunlight_Gallery.jpeg')"></div>
+</div>
+      <div>
+        <h2>Stay like family</h2>
+        <p>Home-cooked meals, warm rooms, forest walks and clear mountain mornings.</p>
+        <ul class="tiles">
+        <li><span aria-hidden="true">&#127956;&#65039;</span><h3>Mountain views</h3><p>Watch the range from your window.</p></li>
+        <li><span aria-hidden="true">&#127858;</span><h3>Home-cooked food</h3><p>Fresh, local meals made with care.</p></li>
+        <li><span aria-hidden="true">&#9832;&#65039;</span><h3>Hot water</h3><p>Warm up after a chilly day out.</p></li>
+        <li><span aria-hidden="true">&#128663;</span><h3>Pick-up on request</h3><p>Tell us when and where you arrive.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+ 
+
+  <section id="rooms">
+    <h2>Rooms</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="img" style="background-image:url('images/room1.jpg')"></div>
+        <h3>Mountain View Double</h3>
+        <p>2 guests, attached bathroom, private window view.</p>
+        <strong>&#8377;0,000 / night</strong>
+      </article>
+      <article class="card">
+        <div class="img" style="background-image:url('images/room2.jpg')"></div>
+        <h3>Family Room</h3>
+        <p>Up to 4 guests, extra space and a sit-out.</p>
+        <strong>&#8377;0,000 / night</strong>
+      </article>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="grid">
+      <button class="shot" data-src="images/Sunrise_Gallery.jpeg" aria-label="Sunrise view"></button>
+      <button class="shot" data-src="images/Homestay_Nightview_Gallery.jpeg" aria-label="Window view"></button>
+      <button class="shot" data-src="images/Darjeelingrange_Nightview_Gallery.jpeg" aria-label="Garden"></button>
+      <button class="shot" data-src="images/Flower_Gallery.jpeg" aria-label="Food"></button>
+      <button class="shot" data-src="images/Landscape_Gallery.jpeg" aria-label="Breakfast"></button>
+      <button class="shot" data-src="images/Sunlight_Gallery.jpeg" aria-label="Breakfast"></button>
+      <button class="shot" data-src="images/Pineforest_Gallery.jpeg" aria-label="Breakfast"></button>
+      <button class="shot" data-src="images/Landscape1_Gallery.jpeg" aria-label="Breakfast"></button>
+    </div>
+    <dialog id="lightbox">
+      <img alt="">
+      <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+  </section>
+
+<section id="location">
+  <h2>Find your way to us</h2>
+  <button id="routeBtn" class="btn" type="button" aria-expanded="false" aria-controls="routeInfo">
+    How to reach
+  </button>
+
+  <div id="routeInfo" hidden>
+    <div class="road" aria-hidden="true">
+      <span class="car">🚗</span>
+      <span class="home">🏡</span>
+    </div>
+    <div class="route-text">
+      <p><strong>Village name: Samsu, District: Darjeeling, State: West Bengal, PIN: xyz</strong></p>
+      <p><strong>Reaching Samsu village takes about 5 to 6 hours.</strong></p>
+      <p><strong>Private cab:</strong> Hire a cab from Bagdogra Airport or New Jalpaiguri (NJP) station
+        straight to Samsu village.</p>
+      <p><strong>Shared cab:</strong> Take a shared cab from NJP to Darjeeling, then another shared cab
+        from Darjeeling to Samsu.</p>
+      <p>Shared cabs may be limited later in the day, so try to start early. Contact us if you need
+        help arranging your ride.</p>
+      <a class="btn" target="_blank" rel="noopener noreferrer"
+         href="https://www.google.com/maps/search/?api=1&query=Kanchenjunga+view+homestay">Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+
+  <section id="book">
+    <h2>Booking enquiry</h2>
+    <form id="enquiry">
+      <label>Name <input name="name" required></label>
+      <label>Check-in <input type="date" name="checkin" required></label>
+      <label>Check-out <input type="date" name="checkout" required></label>
+      <label>Guests <input type="number" name="guests" min="1" max="10" value="2" required></label>
+      <label class="wide">Message <textarea name="message" rows="3"></textarea></label>
+      <button class="btn wide" type="submit">Send on WhatsApp</button>
+    </form>
+  </section>
+</main>
+
+<footer>&copy; <span id="year"></span> Nature View Homestay</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
