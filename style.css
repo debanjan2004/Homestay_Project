@@ -13,7 +13,7 @@ h1, h2, h3 { font-family:Georgia, serif; line-height:1.2; }
 .hero { position:relative; min-height:100vh; min-height:100svh; padding:0; max-width:none;
         display:grid; place-items:center; background:linear-gradient(#24456b, #f2b880); }
 .hero svg, .hero .photo { position:absolute; inset:0; width:100%; height:100%; }
-.hero .photo { background:url('Main_Image.jpeg') center/cover; }
+.hero .photo { background:url('./Main_Image.jpeg') center/cover; }
 .hero-text { position:relative; text-align:center; color:#fff; padding:28px; margin:0 16px;
              background:rgba(10,25,25,.55); border-radius:14px; }
 .hero h1 { font-size:clamp(2rem, 6vw, 4rem); }
